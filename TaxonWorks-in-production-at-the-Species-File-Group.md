@@ -39,7 +39,7 @@ This document pertains only to the instance(s) the **SFG** maintain(s), presentl
 
 ## Code of Conduct
 The TaxonWorks community follows a [Code of Conduct](https://github.com/SpeciesFileGroup/taxonworks/blob/development/CODE_OF_CONDUCT.md).  **Scientists** using TaxonWorks are part of this community. 
-* Don't abuse our collaborations by doing stupid things that aren't legal, that wouldn't be cool. Our collaboration is no-different than any-other between you and any of your other scientific peers, you wouldn't abuse those collaboration, don't abuse ours.
+* Don't abuse our collaborations by doing stupid things that aren't legal, that wouldn't be cool. Our collaboration is no-different than any-other between you and any of your other scientific peers, you wouldn't abuse those collaborations, don't abuse ours.
 
 # Questions and feedback
 Questions, concerns, and suggestions for improvement to this document, and any of the services the **SFG** participates in, can be added to this repository via the Issue tracker.  Private concerns can be addressed to Matt Yoder or Ed DeWalt.
