@@ -28,18 +28,18 @@ This document pertains only to the instance(s) the **SFG** maintain(s), presentl
 * If the **SFG** ceases to support TaxonWorks as a collaborative-service, then the **SFG** will:
   * Notify **scientists** at least 4 months before the service ends, or as soon as possible pending unforeseen events
   * Provide **scientists** with a complete dump of their data in "raw" SQL and CSV formats (note: this feature is planned in general)
-  * Permanently archive and make accessible via publically availble resources (e.g. GitHub, Zenodo, etc.) all supporting data that is cross-project in SQL and CSV formats
+  * Permanently archive and make accessible via publicly available resources (e.g. GitHub, Zenodo, etc.) all supporting data that is cross-project in SQL and CSV formats
   * To the extent possible document how **scientists** can migrate to another service hosting TaxonWorks
 ## Scientists using TaxonWorks
 * If you use TaxonWorks, then regardless of your role, and how you see yourself, the **SFG** considers you a **scientist**. You are helping to do science.
 * **Scientists** understand that regardless of the perceived permanency of resources, things may change.  
 * **Scientists** understand that they can help the TaxonWorks community group in many different ways, and that this growth will in turn help others.  A larger community means more resources, which in turn results in greater longevity (in theory).
 * **Scientists** understand that the **SFG** services regarding TaxonWorks are attempts to help _you_ steward your scientific data, the **SFG** are not stewards of _your_ data.
-* **Scientists** understand that their use of https://sfg.taxonworks.org is as-is, collaborations therein do not mean that downstream services, for example providing publically accessible sites that showcase their data, will also be available.
+* **Scientists** understand that their use of https://sfg.taxonworks.org is as-is, collaborations therein do not mean that downstream services, for example providing publicly accessible sites that showcase their data, will also be available.
 
 ## Code of Conduct
 The TaxonWorks community follows a [Code of Conduct](https://github.com/SpeciesFileGroup/taxonworks/blob/development/CODE_OF_CONDUCT.md).  **Scientists** using TaxonWorks are part of this community. 
-* Don't abuse our collaborations by doing stupid things that aren't legal, that wouldn't be cool. Our collaboration is no-differnet than any-other between you and any of your other scientific peers, you wouldn't abuse those collaboration, don't abuse ours.
+* Don't abuse our collaborations by doing stupid things that aren't legal, that wouldn't be cool. Our collaboration is no-different than any-other between you and any of your other scientific peers, you wouldn't abuse those collaboration, don't abuse ours.
 
 # Questions and feedback
 Questions, concerns, and suggestions for improvement to this document, and any of the services the **SFG** participates in, can be added to this repository via the Issue tracker.  Private concerns can be addressed to Matt Yoder or Ed DeWalt.
@@ -49,7 +49,7 @@ Questions, concerns, and suggestions for improvement to this document, and any o
 No. This is an open collaboration, in turn the **SFG** hopes that our collaborating **scientists** will help [contribute back to the community](https://github.com/SpeciesFileGroup/taxonworks_doc/blob/master/CONTRIBUTING.md).
 
 ## Will the SFG ever charge for use of https://sfg.taxonworks.org?
-As an endowed group we hope to do as much as we can to support the global biodiversity informatics community with the resources and people we have. As our collaborators grow we would be naieve to not be realistic about the costs of these collaborations. 
+As an endowed group we hope to do as much as we can to support the global biodiversity informatics community with the resources and people we have. As our collaborators grow we would be naive to not be realistic about the costs of these collaborations. 
 
 As of now we are committed to growing our collaborations in the manner described here, until at least January 1st, 2023. On or around January 1st, 2023 we anticipate holding a community-wide review, engaging all parties, as to how things are going.  These reviews may precipitate change, but it's in the best interests of the SFG and our collaborators to see that these changers are not drastic. We anticipate similar reviews on a multi-year (3-5) cycle.  The primary purpose of these is to keep communication open, not to figure out a way how to charge our collaborators, we really, really, really, don't want to have to do that if at all possible.
 
