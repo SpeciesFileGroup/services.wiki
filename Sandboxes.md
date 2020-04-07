@@ -1,8 +1,9 @@
 The Species File Group has numerous sandboxes for testing and training purposes.  Their role is described here.
 
-**Data in sandboxes are never transferred to production ("real") instances of TaxonWorks.**
+
 
 # Guidelines 
+* **Data in sandboxes are never transferred to production ("real") instances of TaxonWorks.**.  Sandboxes are not part of a workflow that prepares your data for production use, beyond practicing to see what it might look like in TaxonWorks.
 * It's a sandbox, things made of sand are fragile and will melt away in the wind and water.
 * What you see may be different in the end product, or it might not be there at all.
 * The data you add WILL BE WIPED from time to time, we make no promises for the length of time it will be live. It might be there for days, or minutes. We will not announce wipes.
