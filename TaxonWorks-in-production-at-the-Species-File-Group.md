@@ -9,7 +9,7 @@ _This is a non-binding memorandum of understanding._
 # TaxonWorks in production at Species File Group
 There is no one version of TaxonWorks, rather it is free software intended for use by anyone. Indeed, the **SFG**'s long-term goal is to make TaxonWorks ubiquitous, usable anywhere by anyone. The **SFG** is working to make TaxonWorks community-supported and maintained software, i.e. we strive for a future where the **SFG** is _not_ the primary nexus for TaxonWorks developments.
 
-This document pertains only to the instance(s) the **SFG** maintain(s), presently exclusively at https://sfg.taxonworks.org. It _does not relate to_ any other collaboration, planned or existing (including public pages derived from data within https://sfg.taxonworks.org). 
+This document pertains only to the instance(s) the **SFG** maintain(s), presently exclusively at https://sfg.taxonworks.org. It _does not relate to_ any other collaboration, planned or existing (including public pages derived from data within https://sfg.taxonworks.org). _When the SFG provides a new service to serve public facing websites then a new, second memorandum for that service will emerge._
 
 # Memorandum of understanding
 
