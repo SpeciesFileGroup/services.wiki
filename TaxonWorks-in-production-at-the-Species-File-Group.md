@@ -22,7 +22,7 @@ This document pertains only to the instance(s) the **SFG** maintain(s), presentl
 * The **SFG** will develop TaxonWorks as [completely open-source software](https://github.com/SpeciesFileGroup/taxonworks). 
 * The **SFG** will announce as far in advance as possible as to any:
   * Stoppages in development
-  * Planned changes to availability (> 8 hours) of https://sfg.taxonworks.org
+  * Planned changes to availability (> 8 hours) of https://sfg.taxonworks.org via an email list ([details here](https://speciesfilegroup.org/events.html)). 
   * Major changes to this document {see note at top}
   * Major events that may impact our current development plan and philosophy for TaxonWorks
 * If the **SFG** ceases to support TaxonWorks as a collaborative-service, then the **SFG** will:
