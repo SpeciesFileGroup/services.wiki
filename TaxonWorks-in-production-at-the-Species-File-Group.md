@@ -27,7 +27,7 @@ This document pertains only to the instance(s) the **SFG** maintain(s), presentl
   * Major events that may impact our current development plan and philosophy for TaxonWorks
 * If the **SFG** ceases to support TaxonWorks as a collaborative-service, then the **SFG** will:
   * Notify **scientists** at least 4 months before the service ends, or as soon as possible pending unforeseen events
-  * Provide **scientists** with a complete dump of their data in "raw" SQL and CSV formats (note: this feature is planned in general)
+  * Encourage **scientists** to generate a complete dump of their data in "raw" SQL format (task currently available)
   * Permanently archive and make accessible via publicly available resources (e.g. GitHub, Zenodo, etc.) all supporting data that is cross-project in SQL and CSV formats
   * To the extent possible document how **scientists** can migrate to another service hosting TaxonWorks
 ## Scientists using TaxonWorks
